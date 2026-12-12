@@ -1,5 +1,9 @@
 # Verdigris Greenhouse
 
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Samot72/best-roguelike-deckbuilder-game-20261212-1600-entry/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Samot72/best-roguelike-deckbuilder-game-20261212-1600-entry/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-best--roguelike--deckbuilder-3fa08a)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
 [![prize pool](https://img.shields.io/badge/prize%20pool-%24100-d9a441)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
 [![play offline](https://img.shields.io/badge/plays-offline%20in%20Chrome-b87333)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
